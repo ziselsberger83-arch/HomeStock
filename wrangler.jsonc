@@ -1,0 +1,5 @@
+{
+  "name": "homestock-angebote",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-20"
+}
